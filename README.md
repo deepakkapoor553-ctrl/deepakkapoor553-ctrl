@@ -10,7 +10,7 @@
   📞 <strong>+91 7009409594</strong> &nbsp;|&nbsp; 
   📍 <strong>Sunam, Punjab, India</strong>
 </p>
-
+ 
 <hr>
 
 ## 📖 Professional Summary
