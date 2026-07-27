@@ -1,6 +1,6 @@
 <h1 align="center">👋 Hi, I'm <span style="color:#e67e22;">Deepak Kumar</span></h1>
 <h3 align="center">🚀 BCA Graduate | Java & Web Developer | Problem Solver</h3>
-
+ 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?lines=Java+%7C+Python+%7C+C%2B%2B+Developer;Building+Banking+%26+Management+Systems;Always+learning+new+technologies!&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&size=22">
 </p>
