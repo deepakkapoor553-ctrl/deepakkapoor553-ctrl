@@ -4,7 +4,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?lines=Java+%7C+Python+%7C+C%2B%2B+Developer;Building+Banking+%26+Management+Systems;Always+learning+new+technologies!&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&size=22">
 </p>
-
+ 
 <p align="center">
   📧 <strong>deepakkapoor553@gmail.com</strong> &nbsp;|&nbsp; 
   📞 <strong>+91 7009409594</strong> &nbsp;|&nbsp; 
